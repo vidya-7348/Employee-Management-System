@@ -1,0 +1,150 @@
+@charset "UTF-8";
+
+/* Delete Page Layout */
+.delete-page {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+    flex: 1;
+}
+
+/* Delete Container */
+.delete-container {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Page Heading */
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-heading i {
+    font-size: 38px;
+    color: #dc2626;
+    margin-bottom: 15px;
+}
+
+.page-heading h1 {
+    font-size: 25px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 25px;
+}
+
+/* Label */
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+/* Input Field */
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* Input Focus */
+.form-group input:focus {
+    border-color: #dc2626;
+    box-shadow: 0 0 4px rgba(220, 38, 38, 0.2);
+}
+
+/* Delete Button */
+.delete-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Delete Button Hover */
+.delete-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Button Icon */
+.delete-btn i {
+    margin-right: 8px;
+}
+
+/* Warning Message */
+.warning-message {
+    text-align: center;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Warning Icon */
+.warning-message i {
+    margin-right: 5px;
+}
+
+/* Back to Dashboard */
+.back-link {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.back-link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.back-link a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+.back-link i {
+    margin-right: 6px;
+}
+
+/* Keep Footer at Bottom */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    .delete-page {
+        padding: 25px 15px;
+    }
+
+    .delete-container {
+        padding: 25px 20px;
+    }
+}

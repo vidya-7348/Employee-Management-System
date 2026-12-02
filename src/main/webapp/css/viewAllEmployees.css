@@ -1,0 +1,59 @@
+
+/* Table Container */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Employees Table */
+.employees-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: left;
+}
+
+/* Table Header */
+.employees-table thead {
+    background-color: #1e293b;
+    color: white;
+}
+
+.employees-table th {
+    padding: 15px 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Table Data */
+.employees-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    white-space: nowrap;
+}
+
+/* Alternate Row Background */
+.employees-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Row Hover Effect */
+.employees-table tbody tr:hover {
+    background-color: #eff6ff;
+}
+/* Keep Footer at Bottom */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.employees-page {
+    flex: 1;
+}
+.back-link {
+    text-align: center;
+    margin-top: 45px;
+}

@@ -1,0 +1,16 @@
+# Database credentials
+src/main/resources/db.properties
+
+# Maven generated files
+target/
+
+# Eclipse configuration files
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# Manually copied dependency JARs
+src/main/webapp/WEB-INF/lib/*.jar
